@@ -1,0 +1,18 @@
+# Build output, local package cache and per-machine state never get committed.
+/dist/
+/dist-*/
+/release*/
+/packages/
+/audit-scratch/
+/a90bc5/
+/out/
+/bin/
+/obj/
+.vs/
+*.exe
+*.pyd
+*.dll
+*.pdb
+*.nupkg
+*.dpapi
+self-test*.json
